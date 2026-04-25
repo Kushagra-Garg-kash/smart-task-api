@@ -1,0 +1,44 @@
+smart-task-api/
+│
+├── app/
+│   ├── main.py
+│   │
+│   ├── core/
+│   │   ├── config.py
+│   │   ├── security.py
+│   │
+│   ├── db/
+│   │   ├── base.py
+│   │   ├── session.py
+│   │
+│   ├── models/
+│   │   ├── user.py
+│   │   ├── project.py
+│   │   ├── task.py
+│   │
+│   ├── schemas/
+│   │   ├── user.py
+│   │   ├── project.py
+│   │   ├── task.py
+│   │
+│   ├── crud/
+│   │   ├── user.py
+│   │   ├── project.py
+│   │   ├── task.py
+│   │
+│   ├── api/
+│   │   ├── deps.py
+│   │   └── v1/
+│   │       ├── auth.py
+│   │       ├── users.py
+│   │       ├── projects.py
+│   │       ├── tasks.py
+│   │
+│   └── services/
+│       └── role_checker.py
+│
+├── alembic/
+├── alembic.ini
+├── .env
+├── requirements.txt
+└── README.md
